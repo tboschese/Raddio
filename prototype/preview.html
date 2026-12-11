@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101112"><title>Raddio · Protótipo Android</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}html,body{margin:0;background:#0b0c0d;color:#f4f3ea;font-family:Inter,"Helvetica Neue",Arial,sans-serif}
+body{min-height:100dvh;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 50% 42%,#242822,#101112 50%,#0b0c0d 85%)}
+main{width:min(100%,880px);display:grid;grid-template-columns:minmax(210px,1fr) auto;align-items:center;gap:clamp(32px,6vw,78px)}
+aside{max-width:350px}aside small{font:600 .72rem/1.5 ui-monospace,monospace;letter-spacing:.13em;color:#c9fa52;text-transform:uppercase}
+h1{font-size:clamp(68px,8vw,100px);line-height:.92;letter-spacing:-.105em;font-style:italic;margin:18px 0}h1 span{color:#c9fa52}
+h2{font-size:1.4rem;letter-spacing:-.045em;line-height:1.25;margin:0 0 12px}p{font-size:.95rem;line-height:1.55;color:#b8bcb3;margin:0}
+.phone{width:407px;height:min(866px,calc(100dvh - 44px));border:1px solid #565c4e;border-radius:32px;padding:6px;background:#171819;box-shadow:0 22px 95px #0008}
+iframe{display:block;width:100%;height:100%;border:0;border-radius:25px;background:#101112}
+@media(max-width:760px){body{display:block;padding:0;background:#101112}aside{display:none}main{display:block;width:100%}.phone{width:100%;height:100dvh;border:none;padding:0;border-radius:0;box-shadow:none}iframe{border-radius:0}}
+</style></head><body><main><aside><small>Protótipo Android</small><h1>raddio<span>.</span></h1><h2>Sons sem fronteiras.</h2><p>Ouça uma rádio, escolha um país no mapa ou guarde uma estação nas favoritas.</p></aside><section class="phone" aria-label="Prévia Android"><iframe id="prototype" title="Raddio, protótipo Android interativo" src="index.html" allow="autoplay"></iframe></section></main></body></html>
